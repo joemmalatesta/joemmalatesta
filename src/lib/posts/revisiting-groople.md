@@ -47,6 +47,6 @@ Anyway, after weeks of constant feedback telling me I killed the game rug pulled
 
 Groople started as a means of learning to program, and the updates have mostly been to continue adopting new technology I find exciting, but my favorite part of building and owning this game has been the small but passionate community that has grown around it.
 
-It’s hard for me to fathom, but there are people who have played this game nearly every day for the last 5 years. They share their scores with their friends, and have deepened real relationships with real people because of something I built. I’ve received amazing emails and comments from players, as well as a worried message on twitter when it was down for two days (I overspent my openAI budget).
+It’s hard for me to fathom, but there are people who have played this game nearly every day for the last 5 years. They share their scores with their friends, and have deepened real relationships with real people because of something I built. I’ve received thoughtful emails and comments from players, as well as a worried message on twitter when it was down for two days (I overspent my openAI budget).
 
 To anyone who stumbles on this post and plays or has played [Groople.xyz](https://groople.xyz), thank you for playing, caring enough to let me know when I messed up, and sticking with me while I make it right. You’ve given me an amazing dimension in which I can express my interests, and I can’t be more grateful for that 🫶🏼
